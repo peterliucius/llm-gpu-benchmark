@@ -1,0 +1,74 @@
+{
+  "model_name": "Qwen2-7B",
+  "gpu_name": "RTX 3090",
+  "dtype": "fp16",
+  "load_time_s": 96.503,
+  "load_memory_GB": 15.977,
+  "timestamp": "2026-05-04T11:27:22.838373",
+  "inference_speed": {
+    "short": {
+      "tokens_per_second_mean": 36.314,
+      "tokens_per_second_std": 0.322,
+      "tokens_per_second_min": 35.909,
+      "tokens_per_second_max": 36.892,
+      "latency_mean_s": 1.377,
+      "output_tokens_mean": 50.0
+    },
+    "medium": {
+      "tokens_per_second_mean": 36.582,
+      "tokens_per_second_std": 1.148,
+      "tokens_per_second_min": 34.36,
+      "tokens_per_second_max": 37.402,
+      "latency_mean_s": 5.473,
+      "output_tokens_mean": 200.0
+    },
+    "long": {
+      "tokens_per_second_mean": 34.059,
+      "tokens_per_second_std": 1.615,
+      "tokens_per_second_min": 31.356,
+      "tokens_per_second_max": 36.274,
+      "latency_mean_s": 14.714,
+      "output_tokens_mean": 500.0
+    }
+  },
+  "ttft": {
+    "short": {
+      "ttft_mean_ms": 34.947,
+      "ttft_std_ms": 0.984,
+      "ttft_median_ms": 34.659
+    },
+    "medium": {
+      "ttft_mean_ms": 27.874,
+      "ttft_std_ms": 0.391,
+      "ttft_median_ms": 27.767
+    },
+    "long": {
+      "ttft_mean_ms": 38.497,
+      "ttft_std_ms": 0.45,
+      "ttft_median_ms": 38.541
+    }
+  },
+  "memory": {
+    "peak_memory_GB": 16.014
+  },
+  "throughput": {
+    "batch_1": {
+      "batch_size": 1,
+      "total_tokens_per_second": 33.619,
+      "total_tokens_per_second_std": 3.861,
+      "per_request_tokens_per_second": 33.619
+    },
+    "batch_2": {
+      "batch_size": 2,
+      "total_tokens_per_second": 73.564,
+      "total_tokens_per_second_std": 1.676,
+      "per_request_tokens_per_second": 36.782
+    },
+    "batch_4": {
+      "batch_size": 4,
+      "total_tokens_per_second": 148.719,
+      "total_tokens_per_second_std": 0.898,
+      "per_request_tokens_per_second": 37.18
+    }
+  }
+}

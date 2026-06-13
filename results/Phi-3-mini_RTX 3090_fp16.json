@@ -1,0 +1,80 @@
+{
+  "model_name": "Phi-3-mini",
+  "gpu_name": "RTX 3090",
+  "dtype": "fp16",
+  "load_time_s": 30.774,
+  "load_memory_GB": 7.118,
+  "timestamp": "2026-05-04T00:32:32.916761",
+  "inference_speed": {
+    "short": {
+      "tokens_per_second_mean": 28.964,
+      "tokens_per_second_std": 1.272,
+      "tokens_per_second_min": 26.53,
+      "tokens_per_second_max": 29.938,
+      "latency_mean_s": 1.73,
+      "output_tokens_mean": 50.0
+    },
+    "medium": {
+      "tokens_per_second_mean": 29.05,
+      "tokens_per_second_std": 0.881,
+      "tokens_per_second_min": 27.83,
+      "tokens_per_second_max": 30.008,
+      "latency_mean_s": 6.891,
+      "output_tokens_mean": 200.0
+    },
+    "long": {
+      "tokens_per_second_mean": 30.047,
+      "tokens_per_second_std": 0.17,
+      "tokens_per_second_min": 29.818,
+      "tokens_per_second_max": 30.245,
+      "latency_mean_s": 16.641,
+      "output_tokens_mean": 500.0
+    }
+  },
+  "ttft": {
+    "short": {
+      "ttft_mean_ms": 33.233,
+      "ttft_std_ms": 0.672,
+      "ttft_median_ms": 33.01
+    },
+    "medium": {
+      "ttft_mean_ms": 35.273,
+      "ttft_std_ms": 1.074,
+      "ttft_median_ms": 35.361
+    },
+    "long": {
+      "ttft_mean_ms": 37.672,
+      "ttft_std_ms": 2.228,
+      "ttft_median_ms": 36.633
+    }
+  },
+  "memory": {
+    "peak_memory_GB": 7.319
+  },
+  "throughput": {
+    "batch_1": {
+      "batch_size": 1,
+      "total_tokens_per_second": 30.307,
+      "total_tokens_per_second_std": 0.302,
+      "per_request_tokens_per_second": 30.307
+    },
+    "batch_2": {
+      "batch_size": 2,
+      "total_tokens_per_second": 59.7,
+      "total_tokens_per_second_std": 0.586,
+      "per_request_tokens_per_second": 29.85
+    },
+    "batch_4": {
+      "batch_size": 4,
+      "total_tokens_per_second": 108.503,
+      "total_tokens_per_second_std": 11.332,
+      "per_request_tokens_per_second": 27.126
+    },
+    "batch_8": {
+      "batch_size": 8,
+      "total_tokens_per_second": 235.892,
+      "total_tokens_per_second_std": 1.472,
+      "per_request_tokens_per_second": 29.486
+    }
+  }
+}

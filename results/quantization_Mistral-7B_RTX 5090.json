@@ -1,0 +1,46 @@
+{
+  "model_name": "Mistral-7B",
+  "gpu_name": "RTX 5090",
+  "params_B": 7.2,
+  "timestamp": "2026-05-08T23:49:22.230600",
+  "prompt": "请详细分析深度学习在自然语言处理领域的应用，包括主要模型架构、训练方法和最新进展。",
+  "max_new_tokens": 200,
+  "benchmarks": [
+    {
+      "quantization": "fp16",
+      "tokens_per_second_mean": 49.06044724238522,
+      "tokens_per_second_std": 1.12074701540487,
+      "latency_mean_s": 4.078781700134277,
+      "per_token_latency_ms": 20.393908500671387,
+      "ttft_mean_ms": 23.68311882019043,
+      "ttft_std_ms": 0.3301809622009625,
+      "peak_memory_GB": 13.54,
+      "load_time_s": 8.579309701919556,
+      "load_memory_GB": 14.009
+    },
+    {
+      "quantization": "int8",
+      "tokens_per_second_mean": 7.9827845490009866,
+      "tokens_per_second_std": 0.053628698862355335,
+      "latency_mean_s": 25.0550518989563,
+      "per_token_latency_ms": 125.2752594947815,
+      "ttft_mean_ms": 151.41825675964355,
+      "ttft_std_ms": 0.9106663387184438,
+      "peak_memory_GB": 7.465,
+      "load_time_s": 30.07098937034607,
+      "load_memory_GB": 7.515
+    },
+    {
+      "quantization": "int4-nf4",
+      "tokens_per_second_mean": 21.721917700020477,
+      "tokens_per_second_std": 0.10640112051368875,
+      "latency_mean_s": 9.207510375976563,
+      "per_token_latency_ms": 46.03755187988281,
+      "ttft_mean_ms": 66.1414623260498,
+      "ttft_std_ms": 0.29596758859808925,
+      "peak_memory_GB": 4.095,
+      "load_time_s": 8.096643209457397,
+      "load_memory_GB": 4.367
+    }
+  ]
+}

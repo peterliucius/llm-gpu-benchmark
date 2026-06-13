@@ -1,0 +1,110 @@
+{
+  "model_name": "Mistral-7B",
+  "gpu_name": "RTX 5090",
+  "params_B": 7.2,
+  "dtype": "fp16",
+  "load_time_s": 43.91966915130615,
+  "load_memory_GB": 14.009,
+  "timestamp": "2026-05-08T23:36:12.730040",
+  "inference_speed": {
+    "short": {
+      "tokens_per_second_mean": 48.50801453640156,
+      "tokens_per_second_std": 1.1865198290778005,
+      "tokens_per_second_min": 46.63219647519945,
+      "tokens_per_second_max": 49.575611985128866,
+      "latency_mean_s": 1.031383228302002,
+      "latency_std_s": 0.025583475519989737,
+      "per_token_latency_ms": 20.62766456604004,
+      "output_tokens_mean": 50.0,
+      "num_runs": 5
+    },
+    "medium": {
+      "tokens_per_second_mean": 48.76867768765358,
+      "tokens_per_second_std": 1.116112787361137,
+      "tokens_per_second_min": 46.64889932870604,
+      "tokens_per_second_max": 49.8539405619834,
+      "latency_mean_s": 4.103199911117554,
+      "latency_std_s": 0.09644948750158906,
+      "per_token_latency_ms": 20.51599955558777,
+      "output_tokens_mean": 200.0,
+      "num_runs": 5
+    },
+    "long": {
+      "tokens_per_second_mean": 48.54069548947924,
+      "tokens_per_second_std": 0.6615593535330552,
+      "tokens_per_second_min": 47.76933706455352,
+      "tokens_per_second_max": 49.34317744254613,
+      "latency_mean_s": 10.302547264099122,
+      "latency_std_s": 0.14029249085446652,
+      "per_token_latency_ms": 20.605094528198244,
+      "output_tokens_mean": 500.0,
+      "num_runs": 5
+    }
+  },
+  "ttft": {
+    "short": {
+      "ttft_mean_ms": 23.985958099365234,
+      "ttft_std_ms": 0.4530419676985813,
+      "ttft_min_ms": 23.598670959472656,
+      "ttft_max_ms": 24.938344955444336,
+      "ttft_median_ms": 23.754358291625977,
+      "num_runs": 10
+    },
+    "medium": {
+      "ttft_mean_ms": 23.336362838745117,
+      "ttft_std_ms": 0.3644384825952851,
+      "ttft_min_ms": 22.994041442871094,
+      "ttft_max_ms": 24.285554885864258,
+      "ttft_median_ms": 23.189425468444824,
+      "num_runs": 10
+    },
+    "long": {
+      "ttft_mean_ms": 23.900866508483887,
+      "ttft_std_ms": 0.4194147568248756,
+      "ttft_min_ms": 23.317575454711914,
+      "ttft_max_ms": 25.051116943359375,
+      "ttft_median_ms": 23.822546005249023,
+      "num_runs": 10
+    }
+  },
+  "memory": {
+    "memory_before_allocated_GB": 13.509,
+    "memory_after_allocated_GB": 13.509,
+    "peak_memory_GB": 13.54,
+    "memory_reserved_GB": 13.564
+  },
+  "throughput": {
+    "batch_1": {
+      "batch_size": 1,
+      "total_tokens_per_second": 49.93777037339494,
+      "total_tokens_per_second_std": 0.3282215989292035,
+      "per_request_tokens_per_second": 49.93777037339494,
+      "total_tokens_mean": 100.0,
+      "peak_memory_GB": 13.54
+    },
+    "batch_2": {
+      "batch_size": 2,
+      "total_tokens_per_second": 94.77457194866135,
+      "total_tokens_per_second_std": 0.77763180145716,
+      "per_request_tokens_per_second": 47.38728597433067,
+      "total_tokens_mean": 200.0,
+      "peak_memory_GB": 13.54
+    },
+    "batch_4": {
+      "batch_size": 4,
+      "total_tokens_per_second": 186.93693406915105,
+      "total_tokens_per_second_std": 0.709828577479962,
+      "per_request_tokens_per_second": 46.73423351728776,
+      "total_tokens_mean": 400.0,
+      "peak_memory_GB": 13.569
+    },
+    "batch_8": {
+      "batch_size": 8,
+      "total_tokens_per_second": 385.8269791571789,
+      "total_tokens_per_second_std": 6.421745206523878,
+      "per_request_tokens_per_second": 48.228372394647366,
+      "total_tokens_mean": 800.0,
+      "peak_memory_GB": 13.629
+    }
+  }
+}

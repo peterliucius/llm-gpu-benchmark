@@ -1,0 +1,9 @@
+gpu,vram_GB,fp32_tflops,fp16_tflops,memory_bandwidth_GB_s,compute_capability,tdp_W,price_rmb,release_year,architecture
+RTX 3060,12,12.7,25.3,360,8.6,170,2200,2021,Ampere
+RTX 3090,24,17.8,35.6,936,8.6,350,5500,2020,Ampere
+RTX 4060 Ti,16,22.1,44.2,288,8.9,160,3200,2023,Ada Lovelace
+RTX 4090,24,82.6,165.2,1008,8.9,450,13000,2022,Ada Lovelace
+RTX 5090,32,104.8,209.6,1792,12.0,575,16500,2025,Blackwell
+V100-32GB,32,15.7,31.4,900,7.0,250,18000,2017,Volta
+A100-40GB,40,19.5,39.0,1555,8.0,250,35000,2020,Ampere
+A100-80GB,80,19.5,39.0,2039,8.0,300,65000,2021,Ampere

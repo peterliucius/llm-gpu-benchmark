@@ -1,0 +1,18 @@
+model,gpu,params_B,dtype,batch_size,total_tokens_per_second,per_request_tokens_per_second,peak_memory_GB,total_tokens_per_second_std
+Llama-3-8B,RTX 3090,,,1,26.36,26.36,,0.155
+Llama-3-8B,RTX 3090,,,2,51.373,25.686,,2.769
+Llama-3-8B,RTX 3090,,,4,86.8,21.7,,7.577
+Mistral-7B,RTX 3090,,,1,17.583,17.583,,0.48
+Mistral-7B,RTX 3090,,,2,34.304,17.152,,0.372
+Mistral-7B,RTX 3090,,,4,69.872,17.468,,0.902
+Phi-3-mini,RTX 3090,,,1,30.307,30.307,,0.302
+Phi-3-mini,RTX 3090,,,2,59.7,29.85,,0.586
+Phi-3-mini,RTX 3090,,,4,108.503,27.126,,11.332
+Phi-3-mini,RTX 3090,,,8,235.892,29.486,,1.472
+Qwen2-1.5B,RTX 3090,,,1,19.143,19.143,,1.338
+Qwen2-1.5B,RTX 3090,,,2,37.72,18.86,,1.87
+Qwen2-1.5B,RTX 3090,,,4,69.502,17.376,,6.389
+Qwen2-1.5B,RTX 3090,,,8,158.017,19.752,,1.55
+Qwen2-7B,RTX 3090,,,1,33.619,33.619,,3.861
+Qwen2-7B,RTX 3090,,,2,73.564,36.782,,1.676
+Qwen2-7B,RTX 3090,,,4,148.719,37.18,,0.898

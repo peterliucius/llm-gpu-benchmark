@@ -1,0 +1,8 @@
+model,params_B,fp16_size_GB,int8_size_GB,int4_size_GB,rtx3060_fp16,rtx3060_int8,rtx3060_int4,rtx3090_fp16,rtx3090_int8,rtx3090_int4,rtx4090_fp16,rtx4090_int8,rtx4090_int4,rtx5090_fp16,rtx5090_int8,rtx5090_int4,a100_40gb_fp16,a100_40gb_int8,a100_40gb_int4,a100_80gb_fp16,a100_80gb_int8,a100_80gb_int4
+Qwen2-1.5B,1.5,3.0,1.5,0.75,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Phi-3-mini,3.8,7.6,3.8,1.9,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Qwen2-7B,7.0,14.0,7.0,3.5,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Mistral-7B,7.2,14.4,7.2,3.6,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Llama-3-8B,8.0,16.0,8.0,4.0,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes
+Llama-3-70B,70.0,140.0,70.0,35.0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,Yes,No,Yes
+Qwen2-72B,72.0,144.0,72.0,36.0,No,No,No,No,No,No,No,No,No,No,No,No,No,No,No,Yes,No,Yes

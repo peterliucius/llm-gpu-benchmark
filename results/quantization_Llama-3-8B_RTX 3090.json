@@ -1,0 +1,40 @@
+{
+  "model_name": "Llama-3-8B",
+  "gpu_name": "RTX 3090",
+  "timestamp": "2026-05-04T12:25:21.530062",
+  "benchmarks": [
+    {
+      "quantization": "fp16",
+      "tokens_per_second_mean": 26.28,
+      "tokens_per_second_std": 0.105,
+      "latency_mean_s": 7.61,
+      "ttft_mean_ms": 38.2,
+      "ttft_std_ms": 0.332,
+      "peak_memory_GB": 15.431,
+      "load_time_s": 52.3,
+      "load_memory_GB": 15.145
+    },
+    {
+      "quantization": "int8",
+      "tokens_per_second_mean": 6.06,
+      "tokens_per_second_std": 0.152,
+      "latency_mean_s": 33.007,
+      "ttft_mean_ms": 208.21,
+      "ttft_std_ms": 5.192,
+      "peak_memory_GB": 8.942,
+      "load_time_s": 48.4,
+      "load_memory_GB": 8.658
+    },
+    {
+      "quantization": "int4-nf4",
+      "tokens_per_second_mean": 15.96,
+      "tokens_per_second_std": 0.213,
+      "latency_mean_s": 12.53,
+      "ttft_mean_ms": 83.58,
+      "ttft_std_ms": 0.869,
+      "peak_memory_GB": 5.786,
+      "load_time_s": 39.3,
+      "load_memory_GB": 5.508
+    }
+  ]
+}

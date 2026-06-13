@@ -1,0 +1,74 @@
+{
+  "model_name": "Mistral-7B",
+  "gpu_name": "RTX 3090",
+  "dtype": "fp16",
+  "load_time_s": 27.658,
+  "load_memory_GB": 13.989,
+  "timestamp": "2026-04-27T22:57:41.528342",
+  "inference_speed": {
+    "short": {
+      "tokens_per_second_mean": 17.811,
+      "tokens_per_second_std": 0.126,
+      "tokens_per_second_min": 17.611,
+      "tokens_per_second_max": 17.993,
+      "latency_mean_s": 2.807,
+      "output_tokens_mean": 50.0
+    },
+    "medium": {
+      "tokens_per_second_mean": 17.535,
+      "tokens_per_second_std": 0.048,
+      "tokens_per_second_min": 17.485,
+      "tokens_per_second_max": 17.624,
+      "latency_mean_s": 11.406,
+      "output_tokens_mean": 200.0
+    },
+    "long": {
+      "tokens_per_second_mean": 17.531,
+      "tokens_per_second_std": 0.158,
+      "tokens_per_second_min": 17.264,
+      "tokens_per_second_max": 17.691,
+      "latency_mean_s": 28.524,
+      "output_tokens_mean": 500.0
+    }
+  },
+  "ttft": {
+    "short": {
+      "ttft_mean_ms": 57.508,
+      "ttft_std_ms": 3.126,
+      "ttft_median_ms": 55.555
+    },
+    "medium": {
+      "ttft_mean_ms": 56.074,
+      "ttft_std_ms": 1.489,
+      "ttft_median_ms": 55.327
+    },
+    "long": {
+      "ttft_mean_ms": 61.249,
+      "ttft_std_ms": 1.085,
+      "ttft_median_ms": 60.612
+    }
+  },
+  "memory": {
+    "peak_memory_GB": 14.06
+  },
+  "throughput": {
+    "batch_1": {
+      "batch_size": 1,
+      "total_tokens_per_second": 17.583,
+      "total_tokens_per_second_std": 0.48,
+      "per_request_tokens_per_second": 17.583
+    },
+    "batch_2": {
+      "batch_size": 2,
+      "total_tokens_per_second": 34.304,
+      "total_tokens_per_second_std": 0.372,
+      "per_request_tokens_per_second": 17.152
+    },
+    "batch_4": {
+      "batch_size": 4,
+      "total_tokens_per_second": 69.872,
+      "total_tokens_per_second_std": 0.902,
+      "per_request_tokens_per_second": 17.468
+    }
+  }
+}

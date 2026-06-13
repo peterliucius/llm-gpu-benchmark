@@ -1,0 +1,40 @@
+{
+  "model_name": "Qwen2-7B",
+  "gpu_name": "RTX 3090",
+  "timestamp": "2026-05-04T12:04:59.251697",
+  "benchmarks": [
+    {
+      "quantization": "fp16",
+      "tokens_per_second_mean": 34.0,
+      "tokens_per_second_std": 1.084,
+      "latency_mean_s": 5.889,
+      "ttft_mean_ms": 29.485,
+      "ttft_std_ms": 1.552,
+      "peak_memory_GB": 16.014,
+      "load_time_s": 63.063,
+      "load_memory_GB": 15.977
+    },
+    {
+      "quantization": "int8",
+      "tokens_per_second_mean": 5.312,
+      "tokens_per_second_std": 0.152,
+      "latency_mean_s": 37.685,
+      "ttft_mean_ms": 203.234,
+      "ttft_std_ms": 3.646,
+      "peak_memory_GB": 9.974,
+      "load_time_s": 101.717,
+      "load_memory_GB": 16.014
+    },
+    {
+      "quantization": "int4-nf4",
+      "tokens_per_second_mean": 19.346,
+      "tokens_per_second_std": 0.371,
+      "latency_mean_s": 10.342,
+      "ttft_mean_ms": 76.028,
+      "ttft_std_ms": 7.317,
+      "peak_memory_GB": 7.109,
+      "load_time_s": 81.955,
+      "load_memory_GB": 9.974
+    }
+  ]
+}

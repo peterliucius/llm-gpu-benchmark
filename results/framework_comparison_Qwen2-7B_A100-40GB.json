@@ -1,0 +1,19 @@
+{
+  "model_name": "Qwen2-7B",
+  "gpu_name": "A100-40GB",
+  "timestamp": "2026-05-07T00:38:54.756095",
+  "frameworks": [
+    {
+      "framework": "Transformers",
+      "model_name": "Qwen2-7B",
+      "gpu_name": "A100-40GB",
+      "load_time_s": 9.404848098754883,
+      "total_tokens": 2000,
+      "total_time_s": 46.504348278045654,
+      "throughput_tokens_per_s": 43.00673107044024,
+      "per_request_latency_s": 4.650434827804565,
+      "num_requests": 10,
+      "peak_memory_GB": 16.224987983703613
+    }
+  ]
+}

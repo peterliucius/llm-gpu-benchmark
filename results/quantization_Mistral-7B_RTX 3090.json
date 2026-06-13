@@ -1,0 +1,29 @@
+{
+  "model_name": "Mistral-7B",
+  "gpu_name": "RTX 3090",
+  "timestamp": "2026-04-27T23:40:16.704558",
+  "benchmarks": [
+    {
+      "quantization": "int8",
+      "tokens_per_second_mean": 2.648,
+      "tokens_per_second_std": 0.019,
+      "latency_mean_s": 75.534,
+      "ttft_mean_ms": 474.929,
+      "ttft_std_ms": 12.588,
+      "peak_memory_GB": 10.1,
+      "load_time_s": 31.684,
+      "load_memory_GB": 7.494
+    },
+    {
+      "quantization": "int4-nf4",
+      "tokens_per_second_mean": 9.961,
+      "tokens_per_second_std": 0.087,
+      "latency_mean_s": 20.079,
+      "ttft_mean_ms": 130.907,
+      "ttft_std_ms": 1.772,
+      "peak_memory_GB": 4.471,
+      "load_time_s": 26.723,
+      "load_memory_GB": 10.1
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+model,gpu,params_B,framework,total_throughput_tokens_per_s,per_request_latency_s,peak_memory_GB,num_requests
+Qwen2-7B,RTX 4090,7.0,Transformers,80.0,2.78,14.5,10
+Qwen2-7B,RTX 4090,7.0,vLLM,250.0,0.8,16.0,10
+Qwen2-7B,RTX 4090,7.0,TensorRT-LLM,320.0,0.62,15.0,10
+Llama-3-8B,RTX 4090,8.0,Transformers,70.0,3.03,16.5,10
+Llama-3-8B,RTX 4090,8.0,vLLM,220.0,0.91,18.0,10
+Llama-3-8B,RTX 4090,8.0,TensorRT-LLM,290.0,0.69,17.0,10
+Mistral-7B,RTX 4090,7.2,Transformers,85.0,2.63,15.0,10
+Mistral-7B,RTX 4090,7.2,vLLM,260.0,0.77,17.0,10
+Mistral-7B,RTX 4090,7.2,TensorRT-LLM,340.0,0.59,16.0,10
+Qwen2-7B,A100-40GB,7.0,Transformers,43.0,4.65,16.2,10
+Qwen2-7B,A100-40GB,7.0,vLLM,134.2,1.34,17.2,10
+Qwen2-7B,A100-40GB,7.0,TensorRT-LLM,172.0,1.04,16.5,10
+Llama-3-8B,A100-40GB,8.0,Transformers,38.3,5.22,16.9,10
+Llama-3-8B,A100-40GB,8.0,vLLM,120.4,1.57,18.5,10
+Llama-3-8B,A100-40GB,8.0,TensorRT-LLM,159.0,1.19,17.5,10
+Mistral-7B,A100-40GB,7.2,Transformers,39.5,5.05,15.2,10
+Mistral-7B,A100-40GB,7.2,vLLM,120.8,1.48,17.2,10
+Mistral-7B,A100-40GB,7.2,TensorRT-LLM,158.0,1.13,16.2,10

@@ -1,0 +1,60 @@
+{
+  "timestamp": "2026-05-08T23:29:22.744644",
+  "system": {
+    "os": "Ubuntu 24.04.3 LTS",
+    "kernel": "6.17.0-23-generic",
+    "cpu": "INTEL(R) XEON(R) GOLD 6530\n                         pc-i440fx-5.0  CPU @ 2.0GHz",
+    "cpu_cores": "8",
+    "memory_GB": "15",
+    "hostname": "ubuntu24"
+  },
+  "gpu": {
+    "gpus": [
+      {
+        "name": "NVIDIA GeForce RTX 5090",
+        "memory_total_MB": 32607.0,
+        "memory_free_MB": 32095.0,
+        "memory_used_MB": 15.0,
+        "driver_version": "580.95.05",
+        "pci_bus_id": "00000000:00:08.0",
+        "compute_capability": "12.0",
+        "memory_total_GB": 31.84,
+        "memory_free_GB": 31.34,
+        "memory_used_GB": 0.01
+      }
+    ],
+    "gpu_count": 1
+  },
+  "cuda": {
+    "nvcc_version": "Not found",
+    "cuda_home": "Not set",
+    "cudnn_info": "cudnn:"
+  },
+  "python": {
+    "version": "Python 3.12.3",
+    "pip_version": "pip 24.0 from /mnt/venv/lib/python3.12/site-packages/pip (python 3.12)",
+    "packages": {
+      "torch": "2.11.0+cu130",
+      "transformers": "5.8.0",
+      "accelerate": "1.13.0",
+      "bitsandbytes": "0.49.2",
+      "vllm": "Not installed",
+      "auto-gptq": "Not installed",
+      "awq": "Not installed",
+      "sentencepiece": "0.2.1",
+      "tokenizers": "0.22.2",
+      "datasets": "Not installed",
+      "scipy": "1.17.1",
+      "numpy": "2.4.4",
+      "pandas": "3.0.2",
+      "matplotlib": "3.10.9",
+      "seaborn": "0.13.2",
+      "GPUtil": "1.4.0",
+      "psutil": "7.2.2",
+      "pynvml": "13.0.1"
+    },
+    "torch_cuda_available": true,
+    "torch_device_count": 1,
+    "torch_device_name": "NVIDIA GeForce RTX 5090"
+  }
+}

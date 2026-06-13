@@ -1,0 +1,74 @@
+{
+  "model_name": "Llama-3-8B",
+  "gpu_name": "RTX 3090",
+  "dtype": "fp16",
+  "load_time_s": 48.997,
+  "load_memory_GB": 15.145,
+  "timestamp": "2026-05-04T11:46:45.945979",
+  "inference_speed": {
+    "short": {
+      "tokens_per_second_mean": 25.958,
+      "tokens_per_second_std": 0.308,
+      "tokens_per_second_min": 25.626,
+      "tokens_per_second_max": 26.396,
+      "latency_mean_s": 1.926,
+      "output_tokens_mean": 50.0
+    },
+    "medium": {
+      "tokens_per_second_mean": 26.27,
+      "tokens_per_second_std": 0.101,
+      "tokens_per_second_min": 26.118,
+      "tokens_per_second_max": 26.383,
+      "latency_mean_s": 7.613,
+      "output_tokens_mean": 200.0
+    },
+    "long": {
+      "tokens_per_second_mean": 25.862,
+      "tokens_per_second_std": 0.93,
+      "tokens_per_second_min": 25.099,
+      "tokens_per_second_max": 27.198,
+      "latency_mean_s": 19.358,
+      "output_tokens_mean": 500.0
+    }
+  },
+  "ttft": {
+    "short": {
+      "ttft_mean_ms": 38.827,
+      "ttft_std_ms": 0.723,
+      "ttft_median_ms": 38.623
+    },
+    "medium": {
+      "ttft_mean_ms": 39.442,
+      "ttft_std_ms": 0.656,
+      "ttft_median_ms": 39.163
+    },
+    "long": {
+      "ttft_mean_ms": 42.32,
+      "ttft_std_ms": 0.465,
+      "ttft_median_ms": 42.38
+    }
+  },
+  "memory": {
+    "peak_memory_GB": 15.431
+  },
+  "throughput": {
+    "batch_1": {
+      "batch_size": 1,
+      "total_tokens_per_second": 26.36,
+      "total_tokens_per_second_std": 0.155,
+      "per_request_tokens_per_second": 26.36
+    },
+    "batch_2": {
+      "batch_size": 2,
+      "total_tokens_per_second": 51.373,
+      "total_tokens_per_second_std": 2.769,
+      "per_request_tokens_per_second": 25.686
+    },
+    "batch_4": {
+      "batch_size": 4,
+      "total_tokens_per_second": 86.8,
+      "total_tokens_per_second_std": 7.577,
+      "per_request_tokens_per_second": 21.7
+    }
+  }
+}

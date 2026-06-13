@@ -1,0 +1,19 @@
+{
+  "model_name": "Llama-3-8B",
+  "gpu_name": "A100-40GB",
+  "timestamp": "2026-05-07T00:39:51.994616",
+  "frameworks": [
+    {
+      "framework": "Transformers",
+      "model_name": "Llama-3-8B",
+      "gpu_name": "A100-40GB",
+      "load_time_s": 10.451035737991333,
+      "total_tokens": 2000,
+      "total_time_s": 52.229437828063965,
+      "throughput_tokens_per_s": 38.292581409431875,
+      "per_request_latency_s": 5.2229437828063965,
+      "num_requests": 10,
+      "peak_memory_GB": 16.922494888305664
+    }
+  ]
+}

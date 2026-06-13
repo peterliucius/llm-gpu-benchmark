@@ -1,0 +1,46 @@
+{
+  "model_name": "Qwen2-7B",
+  "gpu_name": "A100-40GB",
+  "params_B": 7.0,
+  "timestamp": "2026-05-07T00:24:28.000315",
+  "prompt": "请详细分析深度学习在自然语言处理领域的应用，包括主要模型架构、训练方法和最新进展。",
+  "max_new_tokens": 200,
+  "benchmarks": [
+    {
+      "quantization": "fp16",
+      "tokens_per_second_mean": 43.78718939273059,
+      "tokens_per_second_std": 2.588908362663255,
+      "latency_mean_s": 4.58328948020935,
+      "per_token_latency_ms": 22.916447401046753,
+      "ttft_mean_ms": 26.181697845458984,
+      "ttft_std_ms": 0.5025922799350447,
+      "peak_memory_GB": 14.202,
+      "load_time_s": 8.995945692062378,
+      "load_memory_GB": 16.225
+    },
+    {
+      "quantization": "int8",
+      "tokens_per_second_mean": 8.12169541693778,
+      "tokens_per_second_std": 0.1497954602530601,
+      "latency_mean_s": 24.63377265930176,
+      "per_token_latency_ms": 123.16886329650879,
+      "ttft_mean_ms": 149.7389793395996,
+      "ttft_std_ms": 6.274950921267451,
+      "peak_memory_GB": 8.148,
+      "load_time_s": 61.75537323951721,
+      "load_memory_GB": 10.154
+    },
+    {
+      "quantization": "int4-nf4",
+      "tokens_per_second_mean": 19.6046188601101,
+      "tokens_per_second_std": 0.19461843625797848,
+      "latency_mean_s": 10.202681350708009,
+      "per_token_latency_ms": 51.01340675354004,
+      "ttft_mean_ms": 74.73704814910889,
+      "ttft_std_ms": 2.4941552635700512,
+      "peak_memory_GB": 5.435,
+      "load_time_s": 37.95895862579346,
+      "load_memory_GB": 7.216
+    }
+  ]
+}
